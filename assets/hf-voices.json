@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hf_984ddbed-83d3-5388-84ce-02fe6c24befa",
+  "hf": "984ddbed-83d3-5388-84ce-02fe6c24befa",
+  "name": "Livia",
+  "gender": "female",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice/984ddbed-83d3-5388-84ce-02fe6c24befa/preview-33230197ddec20fe.mp3"
+ },
+ {
+  "id": "hf_80924413-1ea8-4e64-9719-e00b86796f05",
+  "hf": "80924413-1ea8-4e64-9719-e00b86796f05",
+  "name": "Isabella",
+  "gender": "female",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/120c0cd2-250c-40c8-937e-f31bfe87150d.mp3"
+ },
+ {
+  "id": "hf_75e72cd5-011b-4130-a474-e8b1ab341f04",
+  "hf": "75e72cd5-011b-4130-a474-e8b1ab341f04",
+  "name": "Marisol",
+  "gender": "female",
+  "preview": "https://cdn.higgsfield.ai/audio_voice/e64e0720-9d99-4873-aae5-7d86a803246c.wav"
+ },
+ {
+  "id": "hf_375a3398-e3b4-4f91-845d-42181e352899",
+  "hf": "375a3398-e3b4-4f91-845d-42181e352899",
+  "name": "Luna",
+  "gender": "female",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/b3b5b2a1-7606-4e40-ac69-bf0ba43d3840.mp3"
+ },
+ {
+  "id": "hf_b0f766b7-8703-4bd1-b973-f857c36837b6",
+  "hf": "b0f766b7-8703-4bd1-b973-f857c36837b6",
+  "name": "Maya",
+  "gender": "female",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/dc8d2759-bb32-4b0e-904d-b8873efc958e.mp3"
+ },
+ {
+  "id": "hf_023ebf5e-1970-40d8-825c-a5ef6a1dd4ff",
+  "hf": "023ebf5e-1970-40d8-825c-a5ef6a1dd4ff",
+  "name": "Ines",
+  "gender": "female",
+  "preview": "https://cdn.higgsfield.ai/audio_voice/a35522bb-1734-4a80-8e5f-64c05f1148a8.wav"
+ },
+ {
+  "id": "hf_f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
+  "hf": "f1e8226e-2248-4d5f-b43c-0a79e9949dbf",
+  "name": "Andre",
+  "gender": "male",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/4fd581a5-5349-447a-842d-1b1ab92bafd9.mp3"
+ },
+ {
+  "id": "hf_73a45c18-0c56-4642-a61e-f6b303f8ded1",
+  "hf": "73a45c18-0c56-4642-a61e-f6b303f8ded1",
+  "name": "Leo",
+  "gender": "male",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/65169043-8bf9-403e-84e4-0eb6262026fd.mp3"
+ },
+ {
+  "id": "hf_95429266-c0ac-4137-a209-63b8812b0f23",
+  "hf": "95429266-c0ac-4137-a209-63b8812b0f23",
+  "name": "Julian",
+  "gender": "male",
+  "preview": "https://d1xarpci4ikg0w.cloudfront.net/audio_voice_preset/preview/6d53a63c-d1a3-44e2-a6a7-62777b97aa34.mp3"
+ },
+ {
+  "id": "hf_6f98d3dd-324f-4845-8c28-c1d1647a06cd",
+  "hf": "6f98d3dd-324f-4845-8c28-c1d1647a06cd",
+  "name": "Marcus",
+  "gender": "male",
+  "preview": "https://cdn.higgsfield.ai/audio_voice/cd7a989c-89ba-43c8-bc02-44a8c429825f.wav"
+ }
+]
